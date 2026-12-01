@@ -187,6 +187,7 @@
   },
   "active": "53b3630d80470c1c",
   "lastOpenFiles": [
+    "assets/images/thumbnails/git.png",
     "assets/images/thumbnails/ax.png",
     "assets/images/thumbnails/docker.png",
     "_posts/Infra/Docker/2026-12-01-Docker - Docker Hub에 이미지 올리기.md",
@@ -206,7 +207,6 @@
     "_posts/Infra/Docker/2026-11-30-Docker - 포트 매핑 환경변수 볼륨.md",
     "_posts/Infra/Docker/2026-11-30-Docker - 네트워크와 Docker Compose.md",
     "assets/images/posts/Docker 로 front-end backend 이미지 빌드하고 배포/file-20261130175023120.png",
-    "assets/images/posts/Docker 로 front-end backend 이미지 빌드하고 배포/file-20261130174314482.png",
     "assets/images/posts/Docker 로 front-end backend 이미지 빌드하고 배포",
     "_posts/Infra/Docker/Docker.md",
     "_posts/Infra/Docker/2026-11-24-Docker - 이미지 받기와 정리.md",

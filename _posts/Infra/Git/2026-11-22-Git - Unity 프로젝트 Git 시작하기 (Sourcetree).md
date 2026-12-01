@@ -3,7 +3,7 @@ layout: post
 
 title: "[Git] Unity 프로젝트 Git 시작하기 (Sourcetree, gitignore, 브랜치, PR)"
 
-# excerpt_image: /assets/images/posts/2026-11-22-Git Sourcetree/
+excerpt_image: /assets/images/thumbnails/git.png
 
 categories:
   - Git
