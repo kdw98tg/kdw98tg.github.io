@@ -3,7 +3,7 @@ layout: post
 
 title: "[Claude Code] 2편 - CLAUDE.md와 컨텍스트 관리"
 
-# excerpt_image: /assets/images/posts/2026-11-22-Claude Code 2편/
+excerpt_image: /assets/images/thumbnails/ax.png
 
 categories:
   - AX

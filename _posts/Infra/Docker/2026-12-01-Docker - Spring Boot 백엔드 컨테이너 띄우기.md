@@ -3,6 +3,8 @@ layout: post
 
 title: "[Docker] Spring Boot 백엔드 컨테이너 띄우기 (PostgreSQL 연결)"
 
+excerpt_image: /assets/images/thumbnails/docker.png
+
 categories:
   - Docker
 
@@ -252,3 +254,5 @@ PostgreSQL 글에서 `psql`로 넣었던 데이터가 백엔드 API를 통해 �
 * 컨테이너 안의 `localhost`는 내 컴퓨터가 아니라 그 컨테이너 자신
 * 같은 네트워크 안에서는 컨테이너 이름으로 다른 컨테이너에 접속
 * 이미지를 다시 빌드하면 컨테이너도 지우고 다시 실행해야 반영됨
+
+다음 글 [Docker Compose로 로컬 환경 한 번에 띄우기](/docker/2026/12/01/Docker-Docker-Compose로-로컬-환경-한-번에-띄우기.html)에서는 지금까지 손으로 실행한 세 컨테이너를 Compose 파일 하나로 묶어 봅니다.

@@ -3,7 +3,7 @@ layout: post
 
 title: "[Claude Code] 5편 - Hook과 Subagent"
 
-# excerpt_image: /assets/images/posts/2026-11-22-Claude Code 5편/
+excerpt_image: /assets/images/thumbnails/ax.png
 
 categories:
   - AX

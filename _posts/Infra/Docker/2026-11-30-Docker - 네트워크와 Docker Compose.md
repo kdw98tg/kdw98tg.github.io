@@ -3,6 +3,8 @@ layout: post
 
 title: "[Docker] 네트워크와 Docker Compose (nginx + Flask + MySQL 실습)"
 
+excerpt_image: /assets/images/thumbnails/docker.png
+
 categories:
   - Docker
 

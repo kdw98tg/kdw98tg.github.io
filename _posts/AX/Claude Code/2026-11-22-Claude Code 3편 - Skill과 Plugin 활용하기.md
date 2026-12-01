@@ -3,7 +3,7 @@ layout: post
 
 title: "[Claude Code] 3편 - Skill과 Plugin 활용하기 (PonyTail)"
 
-# excerpt_image: /assets/images/posts/2026-11-22-Claude Code 3편/
+excerpt_image: /assets/images/thumbnails/ax.png
 
 categories:
   - AX

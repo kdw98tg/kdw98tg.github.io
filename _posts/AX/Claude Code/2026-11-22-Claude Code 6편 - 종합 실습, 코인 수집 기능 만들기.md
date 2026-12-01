@@ -3,7 +3,7 @@ layout: post
 
 title: "[Claude Code] 6편 - 종합 실습, Unity MCP로 코인 수집 기능 만들기"
 
-# excerpt_image: /assets/images/posts/2026-11-22-Claude Code 6편/
+excerpt_image: /assets/images/thumbnails/ax.png
 
 categories:
   - AX

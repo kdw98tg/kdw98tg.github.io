@@ -3,6 +3,8 @@ layout: post
 
 title: "[Claude Code] 써볼 만한 스킬·플러그인 모음 (토큰 절약, 영상 편집, 보안 검사)"
 
+excerpt_image: /assets/images/thumbnails/ax.png
+
 categories:
   - AX
 

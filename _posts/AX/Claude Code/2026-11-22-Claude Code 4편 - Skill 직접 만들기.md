@@ -3,7 +3,7 @@ layout: post
 
 title: "[Claude Code] 4편 - Skill 직접 만들기"
 
-# excerpt_image: /assets/images/posts/2026-11-22-Claude Code 4편/
+excerpt_image: /assets/images/thumbnails/ax.png
 
 categories:
   - AX

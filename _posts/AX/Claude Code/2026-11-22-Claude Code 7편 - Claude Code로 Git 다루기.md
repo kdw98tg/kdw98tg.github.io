@@ -3,7 +3,7 @@ layout: post
 
 title: "[Claude Code] 7편 - Claude Code로 Git 다루기 (커밋, 브랜치, PR, 충돌)"
 
-# excerpt_image: /assets/images/posts/2026-11-22-Claude Code 7편/
+excerpt_image: /assets/images/thumbnails/ax.png
 
 categories:
   - AX

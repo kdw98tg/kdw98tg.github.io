@@ -3,6 +3,8 @@ layout: post
 
 title: "[Docker] Dockerfile로 나만의 이미지 만들기 (멀티 스테이지 빌드)"
 
+excerpt_image: /assets/images/thumbnails/docker.png
+
 categories:
   - Docker
 

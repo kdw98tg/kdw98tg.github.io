@@ -3,6 +3,8 @@ layout: post
 
 title: "[Docker] PostgreSQL 컨테이너 띄우기 (볼륨으로 데이터 유지)"
 
+excerpt_image: /assets/images/thumbnails/docker.png
+
 categories:
   - Docker
 
