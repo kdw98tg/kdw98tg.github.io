@@ -1,7 +1,7 @@
 ---
 layout: post
 
-excerpt_image: /assets/images/posts/2026-04-17-React%20recoil/file-20260417152421936.png
+excerpt_image: /assets/images/thumbnails/2026-04-17-React-recoil.png
 
 title: "[React/Js] Recoil을 활용해서 전역 상태 관리하기"
 

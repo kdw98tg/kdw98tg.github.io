@@ -1,7 +1,7 @@
 ---
 layout: post
 
-excerpt_image: /assets/images/posts/2026-04-16-Vite로%20React%20프로젝트%20생성하기/file-20260416124916878.png
+excerpt_image: /assets/images/thumbnails/2026-04-16-Vite%EB%A1%9C-React-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%83%9D%EC%84%B1%ED%95%98%EA%B8%B0.png
 
 title: "[React/Js] Vite로 React 앱 생성하기"
 

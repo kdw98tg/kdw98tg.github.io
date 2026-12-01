@@ -3,7 +3,7 @@ layout: post
 
 title: "[React/Js] React UseEffect 살펴보기"
 
-excerpt_image: /assets/images/posts/Pasted%20image%2020260416101509.png
+excerpt_image: /assets/images/thumbnails/Pasted-image-20260416101509.png
 
 categories:
   - Web

@@ -3,7 +3,7 @@ layout: post
 
 title: "[TypeScript] 유틸리티 타입 직접 만들어 보기"
 
-excerpt_image: /assets/images/posts/2026-05-18-TypeScript/file-20260518163050428.png
+excerpt_image: /assets/images/thumbnails/2026-05-18-TypeScript.png
 
 categories:
   - Languages

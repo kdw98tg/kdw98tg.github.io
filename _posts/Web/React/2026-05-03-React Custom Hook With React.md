@@ -6,7 +6,7 @@ title: "[React/Js] custom hook 으로 useSWR 사용하기"
 categories:
   - Web
 
-excerpt_image: /assets/images/posts/2026-05-03-React%20Custom%20Hook%20With%20React/file-20260503224045029.png
+excerpt_image: /assets/images/thumbnails/2026-05-03-React-Custom-Hook-With-React.png
 
 tags:
   - React

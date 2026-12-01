@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "[vue/js] Vue의 Mustache를 사용하여 html에 값 표현하기"
-excerpt_image: /assets/images/posts/2026-05-13-Vue%20공식문서%20Mustache/file-20260513222057351.png
+excerpt_image: /assets/images/thumbnails/2026-05-13-Vue-%EA%B3%B5%EC%8B%9D%EB%AC%B8%EC%84%9C-Mustache.png
 categories:
   - Web
 tags:

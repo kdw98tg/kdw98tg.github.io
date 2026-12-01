@@ -536,3 +536,5 @@ docker buildx build --platform linux/amd64 -t kdw98tg/sample-frontend:1.0 --push
 ![](assets/images/posts/Docker%20로%20front-end%20backend%20이미지%20빌드하고%20배포/file-20261201141340310.png)
 
 ![](assets/images/posts/Docker%20로%20front-end%20backend%20이미지%20빌드하고%20배포/file-20261201141840762.png)
+
+---

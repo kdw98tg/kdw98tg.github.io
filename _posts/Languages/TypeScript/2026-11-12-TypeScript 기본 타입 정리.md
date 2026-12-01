@@ -3,7 +3,7 @@ layout: post
 
 title: "[TypeScript] 타입스크립트 기본 타입 정리"
 
-excerpt_image: /assets/images/posts/2026-05-18-TypeScript/file-20260518163050428.png
+excerpt_image: /assets/images/thumbnails/2026-05-18-TypeScript.png
 
 categories:
   - Languages

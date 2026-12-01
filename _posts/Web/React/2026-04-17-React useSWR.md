@@ -6,7 +6,7 @@ title: "[React/Js] useSWR을 사용해서 통신 최적화 하기"
 categories:
   - Web
 
-excerpt_image: /assets/images/posts/2026-04-17-React%20useSWR/file-20260417143911966.png
+excerpt_image: /assets/images/thumbnails/2026-04-17-React-useSWR.png
 
 tags:
   - React

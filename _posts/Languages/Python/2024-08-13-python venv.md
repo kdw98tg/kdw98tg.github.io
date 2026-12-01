@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "[python] Python 가상환경 설정하기"
-excerpt_image: /assets/images/posts/2026-06-14-QR%20코드%20외주%20관련%20python%20문법%20정리/file-20260614233247232.png
+excerpt_image: /assets/images/thumbnails/2026-06-14-QR-%EC%BD%94%EB%93%9C-%EC%99%B8%EC%A3%BC-%EA%B4%80%EB%A0%A8-python-%EB%AC%B8%EB%B2%95-%EC%A0%95%EB%A6%AC.png
 categories:
   - Languages
 tags:

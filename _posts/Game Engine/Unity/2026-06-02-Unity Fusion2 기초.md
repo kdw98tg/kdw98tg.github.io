@@ -3,7 +3,7 @@ layout: post
 
 title: "[Unity] Unity Fusion2 기초"
 
-excerpt_image: /assets/images/posts/2026-06-02-Unity%20Fusion2%20기초/file-20260607233025830.png
+excerpt_image: /assets/images/thumbnails/2026-06-02-Unity-Fusion2-%EA%B8%B0%EC%B4%88.png
 
 categories:
   - Game Engine

@@ -3,7 +3,7 @@ layout: post
 
 title: "[TypeScript] tsc 명령어와 tsconfig.json 설정하기"
 
-excerpt_image: /assets/images/posts/2026-05-18-TypeScript/file-20260518163050428.png
+excerpt_image: /assets/images/thumbnails/2026-05-18-TypeScript.png
 
 categories:
   - Languages
