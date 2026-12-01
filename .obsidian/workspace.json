@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "_posts/Infra/Docker/Docker 로 front-end backend 이미지 빌드하고 배포.md",
+                "file": "_posts/Infra/Docker/2026-12-01-Docker - EC2 서버에 배포하기.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Docker 로 front-end backend 이미지 빌드하고 배포"
+              "title": "2026-12-01-Docker - EC2 서버에 배포하기"
             }
           }
         ]
@@ -187,6 +187,10 @@
   },
   "active": "53b3630d80470c1c",
   "lastOpenFiles": [
+    "_posts/Infra/Docker/Docker 로 front-end backend 이미지 빌드하고 배포.md",
+    "_posts/Infra/Docker/2026-12-01-Docker - EC2 서버에 배포하기.md",
+    "assets/images/posts/Docker 로 front-end backend 이미지 빌드하고 배포/ec2-result-masked.png",
+    "assets/images/posts/Docker 로 front-end backend 이미지 빌드하고 배포/file-20261201154129441.png",
     "assets/images/thumbnails/2026-10-20-Unity-Mcp-서버-연결.png",
     "assets/images/thumbnails/2026-06-02-Unity-Fusion2-기초.png",
     "assets/images/thumbnails/just-patrol-icon.png",
@@ -195,12 +199,8 @@
     "assets/images/thumbnails/thumbnail.png",
     "assets/images/thumbnails/KakaoTalk_20260212_134508552.png",
     "assets/images/thumbnails/Pasted-image-20260213093029.png",
-    "assets/images/thumbnails/2026-09-23-미니멀리즘-프로그래머.png",
-    "assets/images/thumbnails/2026-05-18-TypeScript.png",
-    "assets/images/thumbnails/2026-06-14-QR-코드-외주-관련-python-문법-정리.png",
     "_posts/Infra/Docker/2026-12-01-Docker - Docker Hub에 이미지 올리기.md",
     "_posts/Infra/Docker/2026-12-01-Docker - Docker Compose로 로컬 환경 한 번에 띄우기.md",
-    "_posts/Infra/Docker/Docker 로 front-end backend 이미지 빌드하고 배포.md",
     "_posts/Infra/Docker/2026-12-01-Docker - Spring Boot 백엔드 컨테이너 띄우기.md",
     "_posts/Infra/Docker/2026-11-30-Docker - PostgreSQL 컨테이너 띄우기.md",
     "_posts/Infra/Docker/2026-11-30-Docker - 프론트엔드 이미지 빌드하고 실행하기.md",
