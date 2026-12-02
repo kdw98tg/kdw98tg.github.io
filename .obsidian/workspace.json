@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "_posts/Web/React/2026-12-02-패턴으로 익히고 설계로 완성하는 리액트 - 안티패턴 소개.md",
+                "file": "_posts/Web/React/패턴으로 익히고, 설계로 완성하는 리액트 - 리액트 필수개념 이해.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "2026-12-02-패턴으로 익히고 설계로 완성하는 리액트 - 안티패턴 소개"
+              "title": "패턴으로 익히고, 설계로 완성하는 리액트 - 리액트 필수개념 이해"
             }
           }
         ]
@@ -187,9 +187,9 @@
   },
   "active": "53b3630d80470c1c",
   "lastOpenFiles": [
-    "_posts/Web/React/패턴으로 익히고, 설계로 완성하는 리액트 - 안티패턴 소개.md",
-    "_posts/Web/React/2026-12-02-React 안티패턴 소개.md",
     "_posts/Web/React/2026-12-02-패턴으로 익히고 설계로 완성하는 리액트 - 안티패턴 소개.md",
+    "_posts/Web/React/패턴으로 익히고, 설계로 완성하는 리액트 - 리액트 필수개념 이해.md",
+    "_posts/Web/React/2026-12-02-React 안티패턴 소개.md",
     "assets/images/thumbnails/book-react-patterns.png",
     "assets/images/posts/book-react-patterns-cover.png",
     "_posts/Web/React/2026-01-05-React 프로젝트 생성.md",
