@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "_posts/Web/React/패턴으로 익히고, 설계로 완성하는 리액트 - 리액트 애플리케이션 구조.md",
+                "file": "_posts/Web/React/2026-12-03-패턴으로 익히고 설계로 완성하는 리액트 - 리액트 테스팅.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "패턴으로 익히고, 설계로 완성하는 리액트 - 리액트 애플리케이션 구조"
+              "title": "2026-12-03-패턴으로 익히고 설계로 완성하는 리액트 - 리액트 테스팅"
             }
           }
         ]
@@ -187,32 +187,24 @@
   },
   "active": "53b3630d80470c1c",
   "lastOpenFiles": [
-    "_posts/Web/React/2026-12-02-패턴으로 익히고 설계로 완성하는 리액트 - 리액트 애플리케이션 구조.md",
-    "assets/images/posts/패턴으로 익히고, 설계로 완성하는 리액트 - 리액트 애플리케이션 구조/file-20261202221442414.png",
-    "assets/images/posts/패턴으로 익히고, 설계로 완성하는 리액트 - 리액트 애플리케이션 구조/file-20261202221438779.png",
-    "assets/images/posts/패턴으로 익히고, 설계로 완성하는 리액트 - 리액트 애플리케이션 구조/file-20261202221433557.png",
-    "assets/images/posts/패턴으로 익히고, 설계로 완성하는 리액트 - 리액트 애플리케이션 구조/file-20261202221416032.png",
+    "_posts/Web/React/패턴으로 익히고, 설계로 완성하는 리액트 - 리액트 테스팅.md",
+    "_posts/Web/React/2026-12-03-패턴으로 익히고 설계로 완성하는 리액트 - 리액트 테스팅.md",
+    "assets/images/posts/패턴으로 익히고, 설계로 완성하는 리액트 - 리액트 테스팅/file-20261203122910219.png",
+    "assets/images/posts/패턴으로 익히고, 설계로 완성하는 리액트 - 리액트 테스팅/file-20261203122904717.png",
+    "assets/images/posts/패턴으로 익히고, 설계로 완성하는 리액트 - 리액트 테스팅/file-20261203122845348.png",
+    "assets/images/posts/패턴으로 익히고, 설계로 완성하는 리액트 - 리액트 테스팅/file-20261203122805716.png",
+    "assets/images/posts/패턴으로 익히고, 설계로 완성하는 리액트 - 리액트 테스팅/file-20261203115656075.png",
+    "assets/images/posts/패턴으로 익히고, 설계로 완성하는 리액트 - 리액트 테스팅/file-20261203114146039.png",
+    "assets/images/posts/패턴으로 익히고, 설계로 완성하는 리액트 - 리액트 테스팅",
+    "_posts/Web/React/2026-12-02-패턴으로 익히고 설계로 완성하는 리액트 - 안티패턴 소개.md",
+    "_posts/Web/React/패턴으로 익히고, 설계로 완성하는 리액트 - 리액트 필수개념 이해.md",
+    "assets/images/posts/패턴으로 익히고, 설계로 완성하는 리액트 - 리액트 테스팅/file-20261202221442414.png",
+    "assets/images/posts/패턴으로 익히고, 설계로 완성하는 리액트 - 리액트 테스팅/file-20261202221438779.png",
+    "assets/images/posts/패턴으로 익히고, 설계로 완성하는 리액트 - 리액트 테스팅/file-20261202221433557.png",
+    "assets/images/posts/패턴으로 익히고, 설계로 완성하는 리액트 - 리액트 테스팅/file-20261202221416032.png",
     "assets/images/posts/패턴으로 익히고, 설계로 완성하는 리액트 - 리액트 애플리케이션 구조",
     "_posts/Web/React/2026-12-02-패턴으로 익히고 설계로 완성하는 리액트 - 리액트 필수개념 이해.md",
-    "_posts/Web/React/2026-12-02-패턴으로 익히고 설계로 완성하는 리액트 - 안티패턴 소개.md",
-    "_posts/Web/React/2026-04-16-React StrictMode란.md",
-    "_posts/Web/React/2026-04-16-UseMemo.md",
-    "_posts/Web/React/패턴으로 익히고, 설계로 완성하는 리액트 - 리액트 애플리케이션 구조.md",
-    "_site/web/2026/12/02/패턴으로-익히고-설계로-완성하는-리액트-안티패턴-소개.html",
-    "_site/web/2026/12/02/패턴으로-익히고-설계로-완성하는-리액트-리액트-필수개념-이해.html",
-    "_site/web/2026/12/02",
-    "_site/web/2026/12",
-    "_site/docker/2026/12/01/Docker-맥에서-amd64-이미지-빠르게-빌드하기.html",
-    "_site/docker/2026/12/01/Docker-Spring-Boot-백엔드-컨테이너-띄우기.html",
-    "_site/docker/2026/12/01/Docker-GitHub-Actions로-EC2-자동-배포하기.html",
-    "_site/docker/2026/12/01/Docker-Docker-Hub에-이미지-올리기.html",
-    "_site/docker/2026/12/01/Docker-EC2-서버에-배포하기.html",
-    "_site/assets/images/thumbnails/thumbnail.png",
-    "_site/assets/images/thumbnails/just-patrol-icon.png",
-    "_site/assets/images/thumbnails/git.png",
-    "_site/assets/images/thumbnails/docker.png",
-    "_site/assets/images/thumbnails/book-react-patterns.png",
-    "_site/assets/images/thumbnails/ax.png",
+    "_posts/Web/React/2026-12-02-패턴으로 익히고 설계로 완성하는 리액트 - 리액트 애플리케이션 구조.md",
     "_posts/Web/React/2026-12-02-React 안티패턴 소개.md",
     "_posts/Web/React/2026-01-05-React 프로젝트 생성.md",
     "_posts/Infra/Docker/DOCKER2.md",
@@ -228,10 +220,18 @@
     "_posts/Infra/Docker/2026-11-30-Docker - Dockerfile로 이미지 만들기.md",
     "_posts/Infra/Docker/2026-11-30-Docker - 포트 매핑 환경변수 볼륨.md",
     "_posts/Infra/Docker/2026-11-30-Docker - 네트워크와 Docker Compose.md",
+    "assets/images/posts/Docker 로 front-end backend 이미지 빌드하고 배포",
     "_posts/Infra/Docker/Docker.md",
     "_posts/Infra/Docker/2026-11-24-Docker - 이미지 받기와 정리.md",
     "_posts/Infra/Docker/2026-11-24-Docker - 이미지와 컨테이너 개념.md",
     "_posts/Infra/Docker/2026-11-24-Docker - 컨테이너 실행과 관리.md",
-    "file:/Users/kdw98tg/.claude/plugins/cache/ponytail/ponytail/5.3.3/skills/ponytail/SKILL.md"
+    "file:/Users/kdw98tg/.claude/plugins/cache/ponytail/ponytail/5.3.3/skills/ponytail/SKILL.md",
+    "_posts/AX/Claude Code",
+    "_posts/AX",
+    "_posts/Infra/Docker",
+    "assets/images/posts/2026-10-20-Unity Mcp 서버 연결",
+    "_tmp_v.py",
+    "_tmp_fix_slash.py",
+    "_tmp_imgcheck.py"
   ]
 }
