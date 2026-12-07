@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "_posts/Web/React/2026-12-03-패턴으로 익히고 설계로 완성하는 리액트 - 리액트 테스팅.md",
+                "file": "_posts/Web/React/패턴으로 익히고, 설계로 완성하는 리액트 - 리액트 테스팅.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "2026-12-03-패턴으로 익히고 설계로 완성하는 리액트 - 리액트 테스팅"
+              "title": "패턴으로 익히고, 설계로 완성하는 리액트 - 리액트 테스팅"
             }
           }
         ]
@@ -80,7 +80,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 471.4296875
+    "width": 558.33203125
   },
   "right": {
     "id": "471b93de1b600014",
@@ -187,6 +187,7 @@
   },
   "active": "53b3630d80470c1c",
   "lastOpenFiles": [
+    "_posts/Web/React/2026-12-07-패턴으로 익히고 설계로 완성하는 리액트 - 리액트 테스팅 2 태스킹과 비동기 테스트.md",
     "_posts/Web/React/패턴으로 익히고, 설계로 완성하는 리액트 - 리액트 테스팅.md",
     "_posts/Web/React/2026-12-03-패턴으로 익히고 설계로 완성하는 리액트 - 리액트 테스팅.md",
     "assets/images/posts/패턴으로 익히고, 설계로 완성하는 리액트 - 리액트 테스팅/file-20261203122910219.png",
@@ -225,7 +226,6 @@
     "_posts/Infra/Docker/2026-11-24-Docker - 이미지 받기와 정리.md",
     "_posts/Infra/Docker/2026-11-24-Docker - 이미지와 컨테이너 개념.md",
     "_posts/Infra/Docker/2026-11-24-Docker - 컨테이너 실행과 관리.md",
-    "file:/Users/kdw98tg/.claude/plugins/cache/ponytail/ponytail/5.3.3/skills/ponytail/SKILL.md",
     "_posts/AX/Claude Code",
     "_posts/AX",
     "_posts/Infra/Docker",
