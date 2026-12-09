@@ -305,3 +305,78 @@ db auto increment
 유니크 정렬 숫자 등등
 
 이런게 있는데 이 시스템에서는 snowflake를 사용함. 각 특성을 이해하고 적절히 선택해서 사용할 것
+
+---
+
+clustered index, secondray index, coverind index 이해
+
+일단 기본적으로 pk를 만들게 되면 pk를 기준으로 clustered index가 생성됨
+만약 다음 컬럼을 가진 테이블이 있다고 생각해보자
+![](assets/images/posts/kuke%20spring%20강의-2/file-20261209232934433.png)
+article_id, title, content, board_id, writer_id, created_at, modified_at
+
+이렇게 있음.
+
+이런 쿼리를 날린다고 생각해보자
+
+```sql
+select * from article where article_id = 4;
+```
+
+이러면 pk 라서 이미 clustered index 인 article_id 는 순서대로 정리된 index 가 있기 때문에, 빠르게 찾을 수 있음. 
+
+근데 이런 경우가 있다고 생각해보자
+
+```sql
+select * from article where board_id = 1;
+```
+
+이런경우가 생기면, 지금은 조회 기준이 board_id 이기 떄문에, 인덱스화 되어있지 않아서 시간이 엄청 오래 걸린다.
+
+그래서 고민해낸게 새로운 index 매핑을 만들자 라는거임
+
+그걸 secondary index 라고 함
+
+지금 조회가 필요한게 어떤 board 에 있는 article_id 인지가 궁금한거니까
+그거 두개를 매핑하는 인덱스 테이블을 만드는거임
+
+```sql
+create index idx_board_article on article(board_id asc, article_id desc);
+```
+
+이렇게 만들면 board_id 기준으로 먼저 오름차순 정렬하고 같은 board_id 들 안에서 article_id 를 내림차순 정렬함.
+
+![](assets/images/posts/kuke%20spring%20강의-2/file-20261209233312528.png)
+
+이렇게 하면, board_id 를 기준으로 조회했을때, 거기에 해당하는 article_id 를 빠르게 찾을 수 잇음
+
+그다음에 article_id 를 가지고 다른 데이터들을 조회하면 됨. 
+
+그러면 article_id 가 이미 clustered index 이기 때문에 다른 데이터도 빠르게 찾을 수 있음
+
+```sql
+select * from (select article_id from article where board_id=1) t left join article on t.article_id = article.article_id;
+```
+
+이런식으로 하면 됨.
+
+여기서 이제 covering index가 뭐냐?
+
+이제 만들어둔 secondray index를 어떻게 사용하느냐에 따라서 covering index가 되는지가 결정됨
+
+```sql
+select * from article where board_id = 1;
+```
+
+이렇게하면 secondary index가 article_id 를 찾음
+clustred index 기준으로 실제 데이터 조회함
+
+이러면 covering index가 아님
+
+근데 만약
+```sql
+select article_id from article where board_id = 1;
+```
+
+이렇게 되면, secondary index 기준으로 찾아서 바로 반환하면 됨. 이러면 covering index라고 부르는거임
+
