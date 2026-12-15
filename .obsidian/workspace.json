@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "_posts/Web/SpringBoot/kuke spring 강의-3.md",
+                "file": "_posts/Web/SpringBoot/2026-12-14-Spring oauth2 + jwt.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "kuke spring 강의-3"
+              "title": "2026-12-14-Spring oauth2 + jwt"
             }
           }
         ]
@@ -80,7 +80,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 256.5
+    "width": 384.6015625
   },
   "right": {
     "id": "471b93de1b600014",
@@ -187,6 +187,17 @@
   },
   "active": "53b3630d80470c1c",
   "lastOpenFiles": [
+    "assets/images/posts/2026-12-14-Spring oauth2 + jwt/file-20261214142910401.png",
+    "assets/images/posts/2026-12-14-Spring oauth2 + jwt/file-20261214105841138.png",
+    "assets/images/posts/2026-12-14-Spring oauth2 + jwt/file-20261214104435440.png",
+    "assets/images/posts/2026-12-14-Spring oauth2 + jwt/file-20261214104423012.png",
+    "assets/images/posts/2026-12-14-Spring oauth2 + jwt/file-20261214104059288.png",
+    "assets/images/posts/2026-12-14-Spring oauth2 + jwt/file-20261214104048326.png",
+    "assets/images/posts/2026-12-14-Spring oauth2 + jwt",
+    "_posts/Web/SpringBoot/kuke spring 강의-4.md",
+    "_posts/Web/SpringBoot/2026-12-14-Spring oauth2 + jwt.md",
+    "_posts/Web/SpringBoot/2026-12-10-대규모 시스템 설계 - 좋아요 구현 (좋아요 수, 비관적 락, 낙관적 락).md",
+    "_posts/Web/SpringBoot/kuke spring 강의-3.md",
     "_posts/Web/SpringBoot/2026-12-10-대규모 시스템 설계 - 댓글 구현 (2 depth, 무한 depth, Path Enumeration).md",
     "assets/images/posts/2026-12-10-대규모 시스템 설계 - 댓글 구현 (2 depth, 무한 depth, Path Enumeration)/file-20261210123232197.png",
     "assets/images/posts/2026-12-10-대규모 시스템 설계 - 댓글 구현 (2 depth, 무한 depth, Path Enumeration)/file-20261210115320971.png",
@@ -195,18 +206,12 @@
     "assets/images/posts/kuke spring 강의-3/file-20261210115320971.png",
     "assets/images/posts/kuke spring 강의-3",
     "_posts/Web/SpringBoot/kuke spring 강의-2.md",
-    "_posts/Web/SpringBoot/kuke spring 강의-3.md",
     "_posts/Infra/Database/2026-12-09-Clustered Index, Secondary Index, Covering Index.md",
     "assets/images/posts/kuke spring 강의-2/file-20261209233409861.png",
-    "assets/images/posts/kuke spring 강의-2/file-20261209233312528.png",
-    "assets/images/posts/kuke spring 강의-2/file-20261209232934433.png",
     "_posts/Web/SpringBoot/sedtBUxU8",
     "_posts/Web/SpringBoot/2026-12-09-대규모 시스템 설계 - Snowflake ID와 대량 테스트 데이터.md.tmp.34616.a2a567fabe0e",
     "_posts/Web/SpringBoot/2026-12-09-대규모 시스템 설계 - 게시글 목록 페이징 (인덱스, 커버링 인덱스, 무한 스크롤).md",
     "_posts/Web/SpringBoot/2026-12-09-대규모 시스템 설계 - Snowflake ID와 대량 테스트 데이터.md",
-    "assets/images/posts/2026-12-09-대규모 시스템 설계 - 게시글 목록 페이징 (인덱스, 커버링 인덱스, 무한 스크롤)/file-20261209163010983.png",
-    "assets/images/posts/2026-12-09-대규모 시스템 설계 - 게시글 목록 페이징 (인덱스, 커버링 인덱스, 무한 스크롤)/file-20261209162754789.png",
-    "assets/images/posts/2026-12-09-대규모 시스템 설계 - 게시글 목록 페이징 (인덱스, 커버링 인덱스, 무한 스크롤)/file-20261209160034482.png",
     "assets/images/posts/2026-12-09-대규모 시스템 설계 - 게시글 목록 페이징 (인덱스, 커버링 인덱스, 무한 스크롤)",
     "assets/images/posts/2026-12-09-대규모 시스템 설계 - Snowflake ID와 대량 테스트 데이터",
     "_posts/Web/SpringBoot/2026-12-09-대규모 시스템 설계 - 분산 데이터베이스 (샤딩, 복제).md",
@@ -218,7 +223,6 @@
     "_posts/Web/SpringBoot/JWT 토큰 및 스프링 시큐리티 메모.md",
     "_posts/Web/SpringBoot/2026-12-09-대규모 시스템 설계 - 확장, MSA, 멀티 모듈 프로젝트.md",
     "assets/images/posts/2026-12-09-대규모 시스템 설계 - 확장, MSA, 멀티 모듈 프로젝트",
-    "assets/images/posts/kuke spring 강의",
     "_posts/Web/React/2026-12-08-react 프로젝트 생성.md",
     "_posts/Web/SpringBoot/2026-12-08-Spring Boot 프로젝트 의존성 고르기.md",
     "_posts/Infra/Git/2026-12-08-Git - GitHub Flow와 브랜치, 커밋 메시지 규칙.md",
@@ -228,10 +232,6 @@
     "_posts/Web/React/2026-12-07-패턴으로 익히고 설계로 완성하는 리액트 - 합성 패턴.md",
     "_posts/Web/React/패턴으로 익히고, 설계로 완성하는 리액트 - 리액트 설계 원칙 적용.md",
     "_posts/Web/React/2026-12-07-패턴으로 익히고 설계로 완성하는 리액트 - 리액트 데이터 관리.md",
-    "_posts/Web/React/2026-12-07-패턴으로 익히고 설계로 완성하는 리액트 - 리액트 테스팅 2 태스킹과 비동기 테스트.md",
-    "_posts/Web/React/2026-12-03-패턴으로 익히고 설계로 완성하는 리액트 - 리액트 테스팅.md",
-    "_posts/Web/React/2026-12-02-패턴으로 익히고 설계로 완성하는 리액트 - 안티패턴 소개.md",
-    "_posts/Web/React/패턴으로 익히고, 설계로 완성하는 리액트 - 리액트 필수개념 이해.md",
-    "_posts/Web/React/2026-12-02-패턴으로 익히고 설계로 완성하는 리액트 - 리액트 필수개념 이해.md"
+    "_posts/Web/React/2026-12-07-패턴으로 익히고 설계로 완성하는 리액트 - 리액트 테스팅 2 태스킹과 비동기 테스트.md"
   ]
 }
