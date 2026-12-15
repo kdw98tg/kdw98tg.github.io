@@ -163,7 +163,7 @@ Optional<SocialAccount> findByProviderAndProviderUserId(String provider, String 
 
 이제 성공 핸들러에서 로그로 찍어 보면 Access Token이 정상적으로 만들어집니다. (토큰 값은 가렸습니다.)
 
-![](/assets/images/posts/2026-12-14-Spring%20Boot%20-%20JWT%20Access%20Token과%20Refresh%20Token/file-20261214142910401.png)
+![Access Token 발급 로그](/assets/images/posts/2026-12-14-Spring%20Boot%20-%20JWT%20Access%20Token과%20Refresh%20Token/file-20261214142910401.png)
 
 ## 4. Refresh Token
 

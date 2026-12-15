@@ -37,9 +37,9 @@ Google Cloud Console → **API 및 서비스 → 사용자 인증 정보 → OAu
 * 승인된 JavaScript 원본: `http://localhost:5173` (프론트엔드 주소)
 * 승인된 리디렉션 URI: `http://localhost:8080/login/oauth2/code/google`
 
-![](/assets/images/posts/2026-12-14-Spring%20Boot%20-%20Google%20OAuth2%20로그인과%20회원가입/file-20261214104048326.png)
+![OAuth 클라이언트 ID 만들기](/assets/images/posts/2026-12-14-Spring%20Boot%20-%20Google%20OAuth2%20로그인과%20회원가입/file-20261214104048326.png)
 
-![](/assets/images/posts/2026-12-14-Spring%20Boot%20-%20Google%20OAuth2%20로그인과%20회원가입/file-20261214104059288.png)
+![승인된 리디렉션 URI](/assets/images/posts/2026-12-14-Spring%20Boot%20-%20Google%20OAuth2%20로그인과%20회원가입/file-20261214104059288.png)
 
 리디렉션 URI는 Google이 로그인 결과(인가 코드)를 돌려보내는 주소입니다. Spring Security가 기본으로 처리하는 경로가 `/login/oauth2/code/{registrationId}` 이므로 그대로 맞춰 줍니다.
 
@@ -107,11 +107,11 @@ http://localhost:8080/oauth2/authorization/google
 
 Google 계정 선택 화면이 뜹니다.
 
-![](/assets/images/posts/2026-12-14-Spring%20Boot%20-%20Google%20OAuth2%20로그인과%20회원가입/file-20261214104423012.png)
+![Google 계정 선택 화면](/assets/images/posts/2026-12-14-Spring%20Boot%20-%20Google%20OAuth2%20로그인과%20회원가입/file-20261214104423012.png)
 
 `localhost:8080/login`으로 가면 Spring Security가 기본으로 만들어 주는 로그인 페이지도 볼 수 있습니다. 여기까지 뜨면 설정은 잘 된 것입니다.
 
-![](/assets/images/posts/2026-12-14-Spring%20Boot%20-%20Google%20OAuth2%20로그인과%20회원가입/file-20261214104435440.png)
+![Spring Security 기본 로그인 페이지](/assets/images/posts/2026-12-14-Spring%20Boot%20-%20Google%20OAuth2%20로그인과%20회원가입/file-20261214104435440.png)
 
 ## 4. 로그인 성공 핸들러
 
@@ -164,7 +164,7 @@ public class SecurityConfig {
 
 로그인이 끝나면 `localhost:5173`으로 리다이렉트됩니다.
 
-![](/assets/images/posts/2026-12-14-Spring%20Boot%20-%20Google%20OAuth2%20로그인과%20회원가입/file-20261214105841138.png)
+![로그인 후 프론트엔드로 리다이렉트](/assets/images/posts/2026-12-14-Spring%20Boot%20-%20Google%20OAuth2%20로그인과%20회원가입/file-20261214105841138.png)
 
 ## 5. 가입 또는 로그인
 
